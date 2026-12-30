@@ -1,8 +1,8 @@
 {
-  "version": "0.4.20",
-  "fichier": "Servis-0.4.20-Installation.exe",
-  "taille": 30371482,
-  "sha256": "4fbe0f29987a112e19857445850783200dd8fe9cf355072f2a7a824a205258d7",
-  "nouveautes": "Dans la colonne de gauche, « Projets » et « Historique » se replient et se déroulent avec une petite flèche.",
-  "signature": "3eAjan5eRTDqdhLv83dHWKxnJfeloRiF4ce2J2SZRsV11l2EBoEV+F1Q/zG46Z4MxJ5ahqLg7AIbOgRO3K7pCA=="
+  "version": "0.4.21",
+  "fichier": "Servis-0.4.21-Installation.exe",
+  "taille": 30376325,
+  "sha256": "1c3fb97b2024fb15f2ec78526e654835ee9e318d53bf0ae7f347d66e56f84865",
+  "nouveautes": "La colonne de gauche distingue mieux ses titres de leur contenu, et l'historique des mises à jour est dans les Réglages.",
+  "signature": "NVkLfXe6hGuAunEcYB6Sl0/L+hfe4+jfski/UPkM+tD+xX+pIw+cDYjh+4/CikkzAFhtVuok+1FAhvy/9V1aAA=="
 }
