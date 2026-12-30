@@ -1,8 +1,8 @@
 {
-  "version": "0.4.21",
-  "fichier": "Servis-0.4.21-Installation.exe",
-  "taille": 30376325,
-  "sha256": "1c3fb97b2024fb15f2ec78526e654835ee9e318d53bf0ae7f347d66e56f84865",
-  "nouveautes": "La colonne de gauche distingue mieux ses titres de leur contenu, et l'historique des mises à jour est dans les Réglages.",
-  "signature": "NVkLfXe6hGuAunEcYB6Sl0/L+hfe4+jfski/UPkM+tD+xX+pIw+cDYjh+4/CikkzAFhtVuok+1FAhvy/9V1aAA=="
+  "version": "0.4.22",
+  "fichier": "Servis-0.4.22-Installation.exe",
+  "taille": 30394176,
+  "sha256": "a967059369eed3347b73d308e62cf8afb1c859cb751f081c00249e4ef8563b70",
+  "nouveautes": "Des tâches planifiées : Servis fait ce que tu veux à l'heure choisie, une seule fois ou certains jours.",
+  "signature": "UqxuYEkdCO7Q/yWuKNcSz0scOBd8/vc27etNuPWaP5FddC4BSkpBghkJnVupKs1Ubv0TP1LZRH1BISzh00tWAA=="
 }
