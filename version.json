@@ -1,8 +1,8 @@
 {
-  "version": "0.4.19",
-  "fichier": "Servis-0.4.19-Installation.exe",
-  "taille": 30369756,
-  "sha256": "94726330749fdf93473369c008a359d13f6a65401d6e76bfe0ce32846cf716eb",
-  "nouveautes": "Les Réglages, onglet « Mises à jour », ont un interrupteur pour installer les nouvelles versions automatiquement, jamais pendant une tâche.",
-  "signature": "zCpO28vG5Uyk/7dZzr1X655MdYAhxZtZZmrnj9uIEQzxdzWq+AARemKeYO9jh0QQbB1Gu5s3KnLn4Ipl+NmdAA=="
+  "version": "0.4.20",
+  "fichier": "Servis-0.4.20-Installation.exe",
+  "taille": 30371482,
+  "sha256": "4fbe0f29987a112e19857445850783200dd8fe9cf355072f2a7a824a205258d7",
+  "nouveautes": "Dans la colonne de gauche, « Projets » et « Historique » se replient et se déroulent avec une petite flèche.",
+  "signature": "3eAjan5eRTDqdhLv83dHWKxnJfeloRiF4ce2J2SZRsV11l2EBoEV+F1Q/zG46Z4MxJ5ahqLg7AIbOgRO3K7pCA=="
 }
