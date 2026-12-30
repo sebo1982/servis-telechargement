@@ -1,8 +1,8 @@
 {
-  "version": "0.4.22",
-  "fichier": "Servis-0.4.22-Installation.exe",
-  "taille": 30394176,
-  "sha256": "a967059369eed3347b73d308e62cf8afb1c859cb751f081c00249e4ef8563b70",
-  "nouveautes": "Des tâches planifiées : Servis fait ce que tu veux à l'heure choisie, une seule fois ou certains jours.",
-  "signature": "UqxuYEkdCO7Q/yWuKNcSz0scOBd8/vc27etNuPWaP5FddC4BSkpBghkJnVupKs1Ubv0TP1LZRH1BISzh00tWAA=="
+  "version": "0.4.23",
+  "fichier": "Servis-0.4.23-Installation.exe",
+  "taille": 30400916,
+  "sha256": "05121f17ff761c62237a586301628fdb3d62c0e4092e8374416f9c5274a5fe0f",
+  "nouveautes": "Le texte d'un tableau se sélectionne à la souris et se copie avec Ctrl+C, comme le reste de la conversation.",
+  "signature": "2I2Ukvb+Xn/ZlPrvlmE2++1kUVTH2iKRcKR0FAOObqO8uJ9kEVby6OrMfKXi3q9O1I3smV1RJCX0F0n81YUKBw=="
 }
