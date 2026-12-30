@@ -1,8 +1,8 @@
 {
-  "version": "0.4.18",
-  "fichier": "Servis-0.4.18-Installation.exe",
-  "taille": 30368748,
-  "sha256": "48dd841b622e338966cef18f9d88726692207c5305367b96803c0041a3b2fa40",
-  "nouveautes": "Servis te montre la note de chaque mise à jour avant de la lancer. Si tu as sauté des versions, leurs notes sont là aussi.",
-  "signature": "PaMyGWxpYvbO/LaXsgwghHYa0aY7F2sbEMgsDfSEFoR07QrEQmVIoNcxCKgODsnxHnjuZifaEM6nLnCZE2cyCQ=="
+  "version": "0.4.19",
+  "fichier": "Servis-0.4.19-Installation.exe",
+  "taille": 30369756,
+  "sha256": "94726330749fdf93473369c008a359d13f6a65401d6e76bfe0ce32846cf716eb",
+  "nouveautes": "Les Réglages, onglet « Mises à jour », ont un interrupteur pour installer les nouvelles versions automatiquement, jamais pendant une tâche.",
+  "signature": "zCpO28vG5Uyk/7dZzr1X655MdYAhxZtZZmrnj9uIEQzxdzWq+AARemKeYO9jh0QQbB1Gu5s3KnLn4Ipl+NmdAA=="
 }
