@@ -1,8 +1,8 @@
 {
-  "version": "0.4.15",
-  "fichier": "Servis-0.4.15-Installation.exe",
-  "taille": 30342865,
-  "sha256": "9b1820e90ab91ed9043d806cba20752de4c48b8c6f85a5c732ee558767c31204",
-  "nouveautes": "Un bouton « Chercher une mise à jour » dans les Réglages, onglet « Mises à jour ».",
-  "signature": "UyvgCtQuFppbnyA6puUm/WYFLq6O/cJDOkWP692C0ZwI7pevRr8mCHCjvy1NcmXgMdtPDk40KxN4NKISTd/rCg=="
+  "version": "0.4.16",
+  "fichier": "Servis-0.4.16-Installation.exe",
+  "taille": 30346985,
+  "sha256": "6444497587e4ec720e7d2793976628e9a0ca09b10853ebea422467115366fae7",
+  "nouveautes": "Servis retient mieux : il rappelle les notes proches de ta demande et fait un bilan après une tâche longue ou difficile.",
+  "signature": "8T4U1JdATu+ac4pLkVDvK11H48IIQ0qcQecel/374jAZ36LJmdFGCNCyuVEWR4SMFLehGjDr7mIb6P98+iHmDQ=="
 }
