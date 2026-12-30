@@ -1,8 +1,8 @@
 {
-  "version": "0.4.17",
-  "fichier": "Servis-0.4.17-Installation.exe",
-  "taille": 30359777,
-  "sha256": "e8c4156e1705ec12c62d0bc6c499eab47d809477e079ea5a32da777b43954939",
-  "nouveautes": "Des projets : plusieurs conversations liées sur un même travail, avec leur propre mémoire, séparée du reste.",
-  "signature": "cFBZCbslSBE5EUqSqLJ4fHM8Nngp36wX02ufEqj30CX2VW6SuTRW9LvKascTQ0aHIGbgXQQTPli0giw6sJeEDw=="
+  "version": "0.4.18",
+  "fichier": "Servis-0.4.18-Installation.exe",
+  "taille": 30368748,
+  "sha256": "48dd841b622e338966cef18f9d88726692207c5305367b96803c0041a3b2fa40",
+  "nouveautes": "Servis te montre la note de chaque mise à jour avant de la lancer. Si tu as sauté des versions, leurs notes sont là aussi.",
+  "signature": "PaMyGWxpYvbO/LaXsgwghHYa0aY7F2sbEMgsDfSEFoR07QrEQmVIoNcxCKgODsnxHnjuZifaEM6nLnCZE2cyCQ=="
 }
