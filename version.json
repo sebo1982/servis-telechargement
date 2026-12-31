@@ -1,8 +1,8 @@
 {
-  "version": "0.4.23",
-  "fichier": "Servis-0.4.23-Installation.exe",
-  "taille": 30400916,
-  "sha256": "05121f17ff761c62237a586301628fdb3d62c0e4092e8374416f9c5274a5fe0f",
-  "nouveautes": "Le texte d'un tableau se sélectionne à la souris et se copie avec Ctrl+C, comme le reste de la conversation.",
-  "signature": "2I2Ukvb+Xn/ZlPrvlmE2++1kUVTH2iKRcKR0FAOObqO8uJ9kEVby6OrMfKXi3q9O1I3smV1RJCX0F0n81YUKBw=="
+  "version": "0.4.24",
+  "fichier": "Servis-0.4.24-Installation.exe",
+  "taille": 30411537,
+  "sha256": "663a52344fae5d36d782ff531d6f8a5dd40781ed14701c59b9b82a36a127440d",
+  "nouveautes": "Servis peut démarrer avec Windows et rester en fond pour lancer tes tâches planifiées. À activer dans les Réglages, onglet Démarrage.",
+  "signature": "xEC2478MgT9GNJpqhjeplxMBw4UQhXzEWF6bW2R3qplqucRSKT+kq2RnkTvBBoIA/PX8Igz9oJ05l6JltTSUCg=="
 }
