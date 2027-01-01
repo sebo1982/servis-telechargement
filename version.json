@@ -1,8 +1,8 @@
 {
-  "version": "0.4.24",
-  "fichier": "Servis-0.4.24-Installation.exe",
-  "taille": 30411537,
-  "sha256": "663a52344fae5d36d782ff531d6f8a5dd40781ed14701c59b9b82a36a127440d",
-  "nouveautes": "Servis peut démarrer avec Windows et rester en fond pour lancer tes tâches planifiées. À activer dans les Réglages, onglet Démarrage.",
-  "signature": "xEC2478MgT9GNJpqhjeplxMBw4UQhXzEWF6bW2R3qplqucRSKT+kq2RnkTvBBoIA/PX8Igz9oJ05l6JltTSUCg=="
+  "version": "0.4.25",
+  "fichier": "Servis-0.4.25-Installation.exe",
+  "taille": 30418225,
+  "sha256": "4edbb8ac8df0322f72411ddbe8c89fe55c88512cb9e26ac6a2a525bfd64ba90c",
+  "nouveautes": "Quand Windows demande une autorisation ou que le PC est verrouillé, Servis le dit clairement et reprend tout seul ensuite.",
+  "signature": "zlxEdUdBFJyAQl9xMXc4T1C8Iv5Olt8xFvY4/FxTRECNfCj0Cp+W104PtAIlTe8eZR/fGVarALAgF8nRQhSqBg=="
 }
