@@ -1,8 +1,8 @@
 {
-  "version": "0.4.25",
-  "fichier": "Servis-0.4.25-Installation.exe",
-  "taille": 30418225,
-  "sha256": "4edbb8ac8df0322f72411ddbe8c89fe55c88512cb9e26ac6a2a525bfd64ba90c",
-  "nouveautes": "Quand Windows demande une autorisation ou que le PC est verrouillé, Servis le dit clairement et reprend tout seul ensuite.",
-  "signature": "zlxEdUdBFJyAQl9xMXc4T1C8Iv5Olt8xFvY4/FxTRECNfCj0Cp+W104PtAIlTe8eZR/fGVarALAgF8nRQhSqBg=="
+  "version": "0.4.26",
+  "fichier": "Servis-0.4.26-Installation.exe",
+  "taille": 36627347,
+  "sha256": "a62f21b01a0867fd315eb0229b933deac00a3f1c9bed985f73078f3b25c38268",
+  "nouveautes": "Dicte tes demandes avec le micro, et écoute les réponses à voix haute. Tout se passe sur ton PC.",
+  "signature": "Kka4rgilj9Ye0d9zBkGhG08QqC+ywN4Stxh+GvIWrrXMQukvOLdNQscQiVFFpzGOsq62V/iWBUAn4OBKoY47DA=="
 }
