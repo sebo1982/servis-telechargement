@@ -1,8 +1,8 @@
 {
-  "version": "0.4.29",
-  "fichier": "Servis-0.4.29-Installation.exe",
-  "taille": 36991860,
-  "sha256": "7c668d85c70d04655b82b4fd11b5c2bfb66b8969e364465760df8369f0d7d2cd",
-  "nouveautes": "Mode discret : Claude reçoit des étiquettes au lieu de tes noms, lieux, adresses et montants. À activer dans les Réglages.",
-  "signature": "KgFjOtWeAYAKmjj4kP4FCX6xdHW+e6MbZV+B6LLvAfX/o9t4H9E9PKOaNeLmzSyuRTQr74Tyv3rWMIvwnx66BA=="
+  "version": "0.4.30",
+  "fichier": "Servis-0.4.30-Installation.exe",
+  "taille": 36999510,
+  "sha256": "47416e2f438ee8e072a2cb8b85132860ed2ee23b0fed1146b5d5265d87fc988d",
+  "nouveautes": "Un bouclier près du micro montre le mode discret : vert activé, rouge désactivé. Un clic le change.",
+  "signature": "ZyHL20Lh1IKXE+0Ta7YvQ61mqKaei192n3+ytV1sevXA/FaLI4qiKNYg9nRyDlg/7Y2qt+tnXko7YzGFTK83Cg=="
 }
