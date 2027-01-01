@@ -1,8 +1,8 @@
 {
-  "version": "0.4.26",
-  "fichier": "Servis-0.4.26-Installation.exe",
-  "taille": 36627347,
-  "sha256": "a62f21b01a0867fd315eb0229b933deac00a3f1c9bed985f73078f3b25c38268",
-  "nouveautes": "Dicte tes demandes avec le micro, et écoute les réponses à voix haute. Tout se passe sur ton PC.",
-  "signature": "Kka4rgilj9Ye0d9zBkGhG08QqC+ywN4Stxh+GvIWrrXMQukvOLdNQscQiVFFpzGOsq62V/iWBUAn4OBKoY47DA=="
+  "version": "0.4.27",
+  "fichier": "Servis-0.4.27-Installation.exe",
+  "taille": 36629544,
+  "sha256": "ce51fda711fae45248fb1f48be379c23c4c5c18b4c239aef206c294f203f0723",
+  "nouveautes": "La note d'une nouvelle version se lit avant de l'installer, depuis le bandeau ou à côté du bouton de recherche.",
+  "signature": "eXUGvauXJmjz3n4ThrzM66FnoEjR7UKfIagJ4pItqAud6Ly4ZKIYa8oKLhB+e73mKizAvP2oKedL9XlES00DCA=="
 }

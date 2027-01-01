@@ -4,7 +4,7 @@ Un assistant pour Windows : tu écris ce que tu veux faire, il le fait sur ton P
 
 ## Installer
 
-1. [Télécharge Servis 0.4.26](https://github.com/sebo1982/servis-telechargement/raw/main/Servis-0.4.26-Installation.exe).
+1. [Télécharge Servis 0.4.27](https://github.com/sebo1982/servis-telechargement/raw/main/Servis-0.4.27-Installation.exe).
 2. Double-clique dessus. Si Windows affiche « Windows a protégé votre ordinateur », choisis **Informations complémentaires**, puis **Exécuter quand même**.
 
 Il faut Windows 10 ou 11. Ensuite, Servis annonce lui-même les nouvelles versions, et n'installe que celles signées par son auteur.
