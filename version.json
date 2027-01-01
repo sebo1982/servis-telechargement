@@ -1,8 +1,8 @@
 {
-  "version": "0.4.27",
-  "fichier": "Servis-0.4.27-Installation.exe",
-  "taille": 36629544,
-  "sha256": "ce51fda711fae45248fb1f48be379c23c4c5c18b4c239aef206c294f203f0723",
-  "nouveautes": "La note d'une nouvelle version se lit avant de l'installer, depuis le bandeau ou à côté du bouton de recherche.",
-  "signature": "eXUGvauXJmjz3n4ThrzM66FnoEjR7UKfIagJ4pItqAud6Ly4ZKIYa8oKLhB+e73mKizAvP2oKedL9XlES00DCA=="
+  "version": "0.4.29",
+  "fichier": "Servis-0.4.29-Installation.exe",
+  "taille": 36991860,
+  "sha256": "7c668d85c70d04655b82b4fd11b5c2bfb66b8969e364465760df8369f0d7d2cd",
+  "nouveautes": "Mode discret : Claude reçoit des étiquettes au lieu de tes noms, lieux, adresses et montants. À activer dans les Réglages.",
+  "signature": "KgFjOtWeAYAKmjj4kP4FCX6xdHW+e6MbZV+B6LLvAfX/o9t4H9E9PKOaNeLmzSyuRTQr74Tyv3rWMIvwnx66BA=="
 }
